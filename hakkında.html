@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iletişim</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script> 
+$(document).ready(function(){
+  $("#flip").click(function(){
+    $("#panel").slideDown("slow");
+    $("#panel2").slideDown("slow");
+    $("#panel3").slideDown("slow");
+     $("#panel4").slideDown("slow");
+  });
+});
+</script>
+<style> 
+#panel, #flip {
+  padding: 5px;
+  text-align: center;
+  background-color: #8afabb;
+  border: solid 1px #322e2e;
+}
+#panel2, #flip{
+   padding: 5px;
+  text-align: center;
+  background-color: #8bebfb;
+  border: solid 1px #322e2e;
+
+}
+#panel3, #flip{
+   padding: 5px;
+  text-align: center;
+  background-color: pink;
+  border: solid 1px #322e2e;
+
+}
+#panel4, #flip{
+   padding: 5px;
+  text-align: center;
+  background-color: rgb(196, 251, 199);
+  border: solid 1px #322e2e;
+
+} 
+
+#panel {
+  padding: 50px;
+  display: none;
+}
+
+#panel2{
+  padding: 50px;
+  display: none;
+}
+#panel3 {
+  padding: 50px;
+  display: none;
+}
+#panel4 {
+  padding: 50px;
+  display: none;
+}
+</style>
+
+</head>
+<body>
+
+   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Anasayfa</a>
+        
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+           
+            <li class="nav-item">
+              <a class="nav-link" href="kutuphane.html">Film kütüphanesi</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="hakkında.html">Güncelliğimiz</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="odevlerim.html">Ödevlerim</a>
+            </li>
+            
+
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+
+<div id="flip">Güncelliğimizi takip etmek için buraya tıklayınız.</div>
+<div id="panel">İnstagram sayfamız.
+  <img src="images/images (1).png"          width="60px"    alt="not found">
+  <p style="color: blue;">@filmler_495</p>
+</div>
+ <div id="panel2">X (Twiter) sayfamız.
+  <img src="images/twit.png" width="30px" alt="">
+  <p style="color: blue;">Xflimler_495</p>
+ </div>
+ <div id="panel3">Facebook sayfamız. 
+  <img src="images/face.png" width="100px" alt="">
+  <p style="color: blue;">faceflimler_495</p>
+ </div>
+<div id="panel4">E-postamız.
+  <p style="color: blue;">filmler_495@gmail</p>
+</div>
+
+
+
+
+<!--footer-->
+<div class="container-fluid bg-light">
+<footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top "> 
+<p class="col-md-4 mb-0 text-body-primary">© 2025 Company, Inc</p>
+<a href="index.html" class="col-md-4 d-flex align-items-center justify-content-center mb-3 mb-md-0 me-md-auto link-body-emphasis text-decoration-none" aria-label="Bootstrap"> 
+<img src="images/logo.jpg"  width="80px"   alt="not found"> 
+</a> 
+
+<ul class="nav col-md-4 justify-content-end"> 
+<li class="nav-item"><a href="index.html" class="nav-link px-2 text-body-primary">Anasayfa</a></li> 
+<li class="nav-item"><a href="kutuphane.html" class="nav-link px-2 text-body-primary">FK</a></li> 
+<li class="nav-item"><a href="hakkında.html" class="nav-link px-2 text-body-primary">GGG</a></li>
+<li class="nav-item"><a class="nav-link" href="ödevlerim.html">Ödevlerim</a></li>
+ </ul> 
+</footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
